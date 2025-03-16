@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-900 text-gray-100;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+  }
+}
+
+.neon-text {
+  text-shadow: 0 0 10px #00f2fe, 0 0 20px #00f2fe, 0 0 30px #00f2fe;
+}
+
+.neon-border {
+  box-shadow: 0 0 10px #00f2fe, 0 0 20px #00f2fe;
+}
+
+.gradient-text {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-cyan-400 to-purple-500;
+}
+
+.card-hover {
+  @apply transition-transform duration-300 hover:scale-105 hover:shadow-lg hover:shadow-cyan-500/20;
+}
